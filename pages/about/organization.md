@@ -3,7 +3,7 @@ layout: page
 title: USRSE-27 Planning Committee
 description: Planning Committees
 menubar: about
-permalink: about/organization
+permalink: about/organization/
 set_last_modified: true
 ---
 
